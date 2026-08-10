@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memories</title>
+    <meta
+      name="description"
+      content="A premium memory gallery crafted as a cinematic anniversary experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="memories">
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle music">
+      <i class="fa-solid fa-music"></i>
+    </button>
+
+    <header class="site-header" role="banner">
+      <a class="brand" href="index.html">Our Story</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#letter">Letter</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Memories</p>
+          <h1>A gentle collection of the moments that shaped us.</h1>
+          <p>
+            A small gallery for the quiet evenings, the warm mornings, and the soft light that made us pause.
+          </p>
+          <div class="hero-actions">
+            <a href="#gallery" class="button primary">Open the gallery</a>
+            <a href="index.html" class="button secondary">Return home</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="glass-card">
+            <img src="assets/images/memory-hero.svg" alt="Minimal abstract memory artwork" />
+          </div>
+        </div>
+      </section>
+
+      <section id="letter" class="section reveal">
+        <div class="section-intro">
+          <p class="eyebrow">Letter</p>
+          <h2>Words that still feel like home.</h2>
+          <p>Read a note that carries the softness of our story.</p>
+        </div>
+        <article class="story-card panel">
+          <p>
+            I still remember the first time everything felt bigger simply because you were there.
+            You made quiet evenings luminous and ordinary mornings rich with warmth.
+          </p>
+          <p>
+            Love is a steady rhythm: a held hand, a shared pause, the calm knowledge that this is where we belong.
+          </p>
+        </article>
+      </section>
+
+      <section id="timeline" class="section reveal">
+        <div class="section-intro">
+          <p class="eyebrow">Timeline</p>
+          <h2>A few chapters from our journey.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-card panel">
+            <span class="year">2019</span>
+            <div>
+              <h3>The first hello</h3>
+              <p>It was a quiet moment that suddenly made the rest of the day feel brighter.</p>
+            </div>
+          </article>
+          <article class="timeline-card panel">
+            <span class="year">2021</span>
+            <div>
+              <h3>The first adventure</h3>
+              <p>Small steps together became the memory that keeps returning with a smile.</p>
+            </div>
+          </article>
+          <article class="timeline-card panel">
+            <span class="year">2024</span>
+            <div>
+              <h3>The home we built</h3>
+              <p>Not with walls, but with quiet routines, shared light, and a sense of ease.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="section reveal">
+        <div class="section-intro">
+          <p class="eyebrow">Gallery</p>
+          <h2>Moments framed as mood.</h2>
+          <p>Small, refined visuals that feel like a private exhibition of our story.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card panel">
+            <img src="assets/images/gallery-1.svg" alt="Minimal abstract artwork" />
+            <figcaption>Golden light and quiet grace.</figcaption>
+          </figure>
+          <figure class="gallery-card panel">
+            <img src="assets/images/gallery-2.svg" alt="Minimal abstract artwork" />
+            <figcaption>Soft textures and lingering glow.</figcaption>
+          </figure>
+          <figure class="gallery-card panel">
+            <img src="assets/images/gallery-3.svg" alt="Minimal abstract artwork" />
+            <figcaption>Evening calm made unforgettable.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="video" class="section reveal">
+        <article class="video-card panel">
+          <div class="section-intro">
+            <p class="eyebrow">Video</p>
+            <h2>A quiet cinematic pause.</h2>
+            <p>Imagine a soft scene for just the two of us.</p>
+          </div>
+          <div class="video-placeholder">
+            <div>
+              <i class="fa-solid fa-play"></i>
+              <p>Scene from our forever</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="playlist" class="section reveal">
+        <div class="section-intro">
+          <p class="eyebrow">Playlist</p>
+          <h2>Soft music for the evening.</h2>
+        </div>
+        <div class="playlist-list">
+          <article class="playlist-card panel">
+            <div class="song-meta">
+              <strong>Moonlit Promise</strong>
+              <span>Soft piano • 3:22</span>
+            </div>
+            <button class="button secondary" type="button">Play</button>
+          </article>
+          <article class="playlist-card panel">
+            <div class="song-meta">
+              <strong>Rosewater</strong>
+              <span>Warm vocals • 4:08</span>
+            </div>
+            <button class="button secondary" type="button">Play</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="future" class="section reveal">
+        <article class="future-card panel">
+          <p class="eyebrow">Future</p>
+          <h2>There is so much left to love.</h2>
+          <p>
+            Our story continues with quiet mornings, small celebrations, and the softness of being together.
+          </p>
+        </article>
+      </section>
+
+      <section class="section reveal">
+        <article class="ending-card panel">
+          <p class="eyebrow">Ending</p>
+          <h2>Where every chapter feels closer than the last.</h2>
+          <a href="index.html" class="button primary">Return to the beginning</a>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Crafted for a quiet celebration of us.</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Invitation — Happy Anniversary</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main id="app">
+    <!-- Invitation screen (full screen) -->
+    <section id="invitation" class="screen">
+      <div class="invitation-inner">
+        <h1 class="hero-title">A Night For Us</h1>
+        <p class="hero-sub">One simple yes. One unforgettable evening.</p>
+
+        <article class="card" aria-labelledby="event-title">
+          <h2 id="event-title">Event Title Placeholder</h2>
+          <dl class="event-meta">
+            <div>
+              <dt>Date</dt>
+              <dd id="ev-date">June 1, 2027</dd>
+            </div>
+            <div>
+              <dt>Time</dt>
+              <dd id="ev-time">7:00 PM</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd id="ev-place">Somewhere special</dd>
+            </div>
+          </dl>
+          <p class="card-desc">A short romantic description goes here. I will replace this later.</p>
+        </article>
+
+        <button id="acceptBtn" class="btn primary" aria-label="Accept Invitation">❤️ Accept Invitation</button>
+      </div>
+    </section>
+
+    <!-- Memories (long scrolling linear experience) -->
+    <section id="memories" class="hidden">
+      <!-- HERO -->
+      <header id="hero" class="section hero-section">
+        <div class="hero-bg" role="img" aria-label="Soft romantic background">
+          <img src="assets/images/memory-hero.svg" alt="abstract background"/>
+        </div>
+        <div class="hero-content">
+          <h2>Happy Anniversary ❤️</h2>
+          <p class="lead">A short sentence that says everything.</p>
+          <div class="scroll-indicator">Scroll ↓</div>
+        </div>
+      </header>
+
+      <!-- OUR STORY (letter) -->
+      <section id="story" class="section letter-section">
+        <div class="container">
+          <h3>Our Story</h3>
+          <article class="letter">
+            <p><!-- placeholder letter content; replace later --></p>
+            <p></p>
+            <p></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- TIMELINE -->
+      <section id="timeline" class="section timeline-section">
+        <div class="container">
+          <h3>Timeline</h3>
+          <div class="timeline-list" id="timelineList">
+            <!-- Timeline items inserted by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="gallery" class="section gallery-section">
+        <div class="container">
+          <h3>Anniversary Gallery</h3>
+          <div class="grid" id="galleryGrid">
+            <!-- gallery items by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEO -->
+      <section id="video" class="section video-section">
+        <div class="container">
+          <h3>Video</h3>
+          <div class="video-thumb" id="videoThumb" tabindex="0" role="button" aria-label="Play video">
+            <img src="assets/images/hero-portrait.svg" alt="video thumbnail">
+            <div class="play">▶</div>
+          </div>
+          <video id="mainVideo" controls class="hidden" width="100%">
+            <source src="" type="video/mp4">
+            <!-- user will replace source later -->
+          </video>
+        </div>
+      </section>
+
+      <!-- THANK YOU -->
+      <section id="thankyou" class="section thank-section">
+        <div class="container">
+          <h3>Thank You ❤️</h3>
+          <p></p>
+          <p></p>
+        </div>
+      </section>
+
+      <!-- ENDING -->
+      <section id="ending" class="section ending-section">
+        <div class="container">
+          <blockquote class="quote">"To the moon and back — always."</blockquote>
+          <div class="heart-anim" aria-hidden="true">❤️</div>
+          <button id="backBtn" class="btn" aria-label="Back to Invitation">Back to Invitation</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- Modals & overlays -->
+    <div id="overlay" class="overlay hidden"></div>
+
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-controls">
+        <button id="modalPrev" class="btn">Previous</button>
+        <button id="modalNext" class="btn">Next</button>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Love Letter</title>
+    <meta
+      name="description"
+      content="A premium anniversary website crafted as an intimate love letter."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-card">
+        <p class="eyebrow">A quiet celebration</p>
+        <h1>A love letter written for you.</h1>
+        <div class="loading-bar"><span></span></div>
+      </div>
+    </div>
+
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle music">
+      <i class="fa-solid fa-music"></i>
+    </button>
+
+    <header class="site-header" role="banner">
+      <a class="brand" href="index.html">Our Story</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#opening">Opening</a>
+        <a href="#countdown">Countdown</a>
+        <a href="memories.html">Memories</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Anniversary</p>
+          <h1>A soft story of us.</h1>
+          <p>
+            Elegant motion, thoughtful details, and the next chapter waiting gently in the wings.
+          </p>
+          <div class="hero-actions">
+            <a href="#opening" class="button primary">Open the letter</a>
+            <a href="memories.html" class="button secondary">Explore memories</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="glass-card">
+            <img src="assets/images/hero-portrait.svg" alt="Minimal abstract romantic artwork" />
+          </div>
+        </div>
+      </section>
+
+      <section id="opening" class="section reveal">
+        <div class="section-intro">
+          <p class="eyebrow">Opening</p>
+          <h2>A note from the heart.</h2>
+          <p>One delicate moment where everything feels calm and clear.</p>
+        </div>
+        <div class="opening-layout">
+          <button class="envelope" id="envelope" type="button" aria-label="Open the envelope">
+            <span class="envelope-front"></span>
+            <span class="envelope-back"></span>
+            <span class="heart-mark"><i class="fa-solid fa-heart"></i></span>
+          </button>
+          <article class="letter-panel panel" id="letterPanel">
+            <p class="letter-date">August 10, 2026</p>
+            <h3>My dearest love,</h3>
+            <p>
+              Thank you for making everyday moments feel sacred and for letting me be part of your quietest
+              smiles.
+            </p>
+            <p>
+              Happy anniversary — our story is still unfolding, and I am grateful for every page.
+            </p>
+            <p class="signature">Always yours</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="invitation" class="section reveal">
+        <div class="section-intro">
+          <p class="eyebrow">Invitation</p>
+          <h2>Step into the quiet chapters.</h2>
+          <p>
+            A few moments, presented like a gentle breath in a slow evening.
+          </p>
+        </div>
+        <article class="story-card panel">
+          <p>
+            The most luxurious feeling is the calm certainty of being with someone who understands the silence.
+            This is a small room of soft memories we can return to again and again.
+          </p>
+          <a href="memories.html" class="button primary">Step into the memories</a>
+        </article>
+      </section>
+
+      <section id="countdown" class="section reveal">
+        <div class="countdown-card panel">
+          <div class="section-intro">
+            <p class="eyebrow">Countdown</p>
+            <h2>Until our next beautiful moment.</h2>
+            <p>Each number is a quiet reminder that love moves us forward together.</p>
+          </div>
+          <div class="countdown-grid">
+            <div class="countdown-unit">
+              <strong data-unit="days">00</strong>
+              <em>Days</em>
+            </div>
+            <div class="countdown-unit">
+              <strong data-unit="hours">00</strong>
+              <em>Hours</em>
+            </div>
+            <div class="countdown-unit">
+              <strong data-unit="minutes">00</strong>
+              <em>Minutes</em>
+            </div>
+            <div class="countdown-unit">
+              <strong data-unit="seconds">00</strong>
+              <em>Seconds</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal redirect-section">
+        <article class="ending-card panel">
+          <p class="eyebrow">Continue</p>
+          <h2>There is more to discover.</h2>
+          <a href="memories.html" class="button primary">Continue</a>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Crafted with quiet grace for the one who matters most.</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
