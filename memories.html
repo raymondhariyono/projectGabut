@@ -1,190 +1,397 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Memories</title>
-    <meta
-      name="description"
-      content="A premium memory gallery crafted as a cinematic anniversary experience."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="assets/css/styles.css" />
-  </head>
-  <body data-page="memories">
-    <button class="music-toggle" id="musicToggle" aria-label="Toggle music">
-      <i class="fa-solid fa-music"></i>
-    </button>
 
-    <header class="site-header" role="banner">
-      <a class="brand" href="index.html">Our Story</a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#letter">Letter</a>
-        <a href="#timeline">Timeline</a>
-        <a href="#gallery">Gallery</a>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Memories — Happy Anniversary</title>
+  <meta name="description" content="A premium memory gallery crafted as a cinematic anniversary experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
 
-    <main>
-      <section class="hero section reveal">
-        <div class="hero-copy">
-          <p class="eyebrow">Memories</p>
-          <h1>A gentle collection of the moments that shaped us.</h1>
-          <p>
-            A small gallery for the quiet evenings, the warm mornings, and the soft light that made us pause.
-          </p>
-          <div class="hero-actions">
-            <a href="#gallery" class="button primary">Open the gallery</a>
-            <a href="index.html" class="button secondary">Return home</a>
+<body data-page="memories">
+  <!-- Audio Player -->
+  <audio id="bgAudio" loop preload="auto">
+    <source src="assets/music/%5BMV%5D%20%EC%88%98%EC%A7%80(Suzy)%2C%20%EB%B0%B1%ED%98%84(BAEKHYUN)%20-%20Dream.mp3"
+      type="audio/mpeg" />
+  </audio>
+
+  <!-- Soft background music button -->
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music" type="button">
+    <i class="fa-solid fa-music"></i>
+  </button>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section id="hero" class="hero section reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">Memories</p>
+        <h1>A quiet story told in light.</h1>
+        <p>
+          Happy Anniversary ❤️<br />
+          A refined collection of moments that feel like a gentle invitation to stay a little longer.
+        </p>
+        <div class="scroll-indicator">
+          <span>Scroll down</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="glass-card">
+          <img src="assets/images/anniversarySecond.webp" alt="Anniversary photo hero" />
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- Section 2: Today's Rundown -->
+    <section id="rundown" class="section reveal">
+      <div class="section-intro">
+        <p class="eyebrow">Anniversary Schedule</p>
+        <h2>Today's Rundown</h2>
+        <p>Our special plan for an unforgettable day together.</p>
+      </div>
+      <div class="rundown-container panel">
+        <div class="rundown-timeline">
+          <div class="rundown-item">
+            <div class="rundown-time">
+              <i class="fa-regular fa-clock"></i>
+              <span>1:00 PM</span>
+            </div>
+            <div class="rundown-dot"></div>
+            <div class="rundown-content">
+              <h3>I'll Pick You Up</h3>
+              <p>Starting our special day together right from your doorstep. 🚗</p>
+            </div>
+          </div>
+
+          <div class="rundown-item">
+            <div class="rundown-time">
+              <i class="fa-regular fa-clock"></i>
+              <span>1:30 PM – 3:30 PM</span>
+            </div>
+            <div class="rundown-dot"></div>
+            <div class="rundown-content">
+              <h3>Cafe Kean — Small Talk & Photobooth</h3>
+              <p>Enjoying coffee, catching up with sweet conversations, and capturing memories at the photobooth. ☕📸
+              </p>
+            </div>
+          </div>
+
+          <div class="rundown-item">
+            <div class="rundown-time">
+              <i class="fa-regular fa-clock"></i>
+              <span>3:45 PM – 4:30 PM</span>
+            </div>
+            <div class="rundown-dot"></div>
+            <div class="rundown-content">
+              <h3>Walk Around Mall & Buying Gifts</h3>
+              <p>Strolling through Qmall together and picking out special gifts. 🛍️✨</p>
+            </div>
+          </div>
+
+          <div class="rundown-item">
+            <div class="rundown-time">
+              <i class="fa-regular fa-clock"></i>
+              <span>4:31 PM – 5:00 PM</span>
+            </div>
+            <div class="rundown-dot"></div>
+            <div class="rundown-content">
+              <h3>Opening Our Gifts</h3>
+              <p>Unwrapping our surprises and sharing the love behind each gift. 🎁❤️</p>
+            </div>
+          </div>
+
+          <div class="rundown-item">
+            <div class="rundown-time">
+              <i class="fa-regular fa-clock"></i>
+              <span>5:01 PM – 6:00 PM</span>
+            </div>
+            <div class="rundown-dot"></div>
+            <div class="rundown-content">
+              <h3>Sunset Ride on Motorcycle</h3>
+              <p>Riding around town together on the motorcycle, enjoying the evening breeze. 🛵🌅</p>
+            </div>
           </div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="glass-card">
-            <img src="assets/images/memory-hero.svg" alt="Minimal abstract memory artwork" />
-          </div>
-        </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="letter" class="section reveal">
-        <div class="section-intro">
-          <p class="eyebrow">Letter</p>
-          <h2>Words that still feel like home.</h2>
-          <p>Read a note that carries the softness of our story.</p>
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- Section 2: Our Song (First when scrolled down) -->
+    <section id="our-song" class="section reveal">
+      <article class="featured-song-card panel">
+        <div class="song-card-badge">🎵 Our Song</div>
+        <h2 class="song-title">Dream</h2>
+        <p class="song-artist">Suzy & Baekhyun</p>
+        <blockquote class="song-quote">"This song will always remind me of you."</blockquote>
+        <div class="song-controls">
+          <button id="ourSongPlayBtn" class="button primary play-song-btn" type="button">
+            <i class="fa-solid fa-play"></i> <span class="play-btn-text">Play</span>
+          </button>
         </div>
-        <article class="story-card panel">
-          <p>
-            I still remember the first time everything felt bigger simply because you were there.
-            You made quiet evenings luminous and ordinary mornings rich with warmth.
-          </p>
-          <p>
-            Love is a steady rhythm: a held hand, a shared pause, the calm knowledge that this is where we belong.
-          </p>
+      </article>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- Section 3: Milestones / Stats -->
+    <section id="stats" class="section reveal">
+      <div class="section-intro">
+        <p class="eyebrow">Milestones</p>
+        <h2>Small number. Big meaning.</h2>
+        <p>Each count is a memory, a long day, a quiet evening, a shared smile.</p>
+      </div>
+      <div class="stats-grid three-col">
+        <article class="stat-card panel">
+          <strong id="daysTogetherStat" data-dynamic-days="2023-08-12">0</strong>
+          <span>Days together</span>
         </article>
-      </section>
+        <article class="stat-card panel">
+          <strong data-value="1000" data-suffix="+">0</strong>
+          <span>Photos captured</span>
+        </article>
+        <article class="stat-card panel">
+          <strong data-value="100" data-suffix="+">0</strong>
+          <span>Dates remembered</span>
+        </article>
+      </div>
+    </section>
 
-      <section id="timeline" class="section reveal">
-        <div class="section-intro">
-          <p class="eyebrow">Timeline</p>
-          <h2>A few chapters from our journey.</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-card panel">
-            <span class="year">2019</span>
-            <div>
-              <h3>The first hello</h3>
-              <p>It was a quiet moment that suddenly made the rest of the day feel brighter.</p>
-            </div>
-          </article>
-          <article class="timeline-card panel">
-            <span class="year">2021</span>
-            <div>
-              <h3>The first adventure</h3>
-              <p>Small steps together became the memory that keeps returning with a smile.</p>
-            </div>
-          </article>
-          <article class="timeline-card panel">
-            <span class="year">2024</span>
-            <div>
-              <h3>The home we built</h3>
-              <p>Not with walls, but with quiet routines, shared light, and a sense of ease.</p>
-            </div>
-          </article>
-        </div>
-      </section>
+    <div class="section-divider" aria-hidden="true"><span></span></div>
 
-      <section id="gallery" class="section reveal">
-        <div class="section-intro">
-          <p class="eyebrow">Gallery</p>
-          <h2>Moments framed as mood.</h2>
-          <p>Small, refined visuals that feel like a private exhibition of our story.</p>
-        </div>
-        <div class="gallery-grid">
-          <figure class="gallery-card panel">
-            <img src="assets/images/gallery-1.svg" alt="Minimal abstract artwork" />
-            <figcaption>Golden light and quiet grace.</figcaption>
-          </figure>
-          <figure class="gallery-card panel">
-            <img src="assets/images/gallery-2.svg" alt="Minimal abstract artwork" />
-            <figcaption>Soft textures and lingering glow.</figcaption>
-          </figure>
-          <figure class="gallery-card panel">
-            <img src="assets/images/gallery-3.svg" alt="Minimal abstract artwork" />
-            <figcaption>Evening calm made unforgettable.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section id="video" class="section reveal">
-        <article class="video-card panel">
-          <div class="section-intro">
-            <p class="eyebrow">Video</p>
-            <h2>A quiet cinematic pause.</h2>
-            <p>Imagine a soft scene for just the two of us.</p>
+    <!-- Section 4: Letter -->
+    <section id="letter" class="section reveal">
+      <div class="section-intro">
+        <p class="eyebrow">Letter</p>
+        <h2>Happy 3rd Anniversary, My Love ❤️</h2>
+        <p>A little note for us and everything we've been through.</p>
+      </div>
+      <article class="story-card panel letter-card" aria-label="Open letter from your love">
+        <div class="letter-header">
+          <span class="letter-mark" aria-hidden="true"><i class="fa-solid fa-envelope-open-text"></i></span>
+          <div>
+            <p class="eyebrow">3rd Anniversary Note</p>
+            <p class="letter-label">For you, only.</p>
           </div>
-          <div class="video-placeholder">
-            <div>
-              <i class="fa-solid fa-play"></i>
-              <p>Scene from our forever</p>
+        </div>
+        <div class="letter-content">
+          <p>
+            Happy 3rd anniversary, my love! Thank you so much for sticking by my side all this time. We’ve had our fair
+            share of fights, so many "I'm sorry"s, and countless "thank you"s, but I’m so grateful we're still together
+            after all the trials we faced this year.
+          </p>
+          <p>
+            This year definitely wasn't our best or easiest year—we both had so many personal life struggles and hurdles
+            to face, but we pulled through together. For the coming year, I promise I'll always be right here for you,
+            standing by your side through every step of your journey.
+          </p>
+          <p>
+            As we head into our 4th year, I really hope we get to spend even more time together, that everything gets
+            easier for both of us, and that life brings us so many wonderful things.
+          </p>
+          <p>
+            Thank you so much, my love, for staying by my side until now.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- Section 5: Timeline -->
+    <section id="timeline" class="section reveal">
+      <div class="section-intro">
+        <p class="eyebrow">Timeline</p>
+        <h2>Chapters from our journey.</h2>
+        <p>Each memory is a quiet milestone, captured with grace.</p>
+      </div>
+      <div class="timeline-grid" role="list">
+        <article class="timeline-card panel timeline-left" tabindex="0" role="button"
+          aria-label="Open first date memory" data-title="First Date as a Couple" data-date="First Date"
+          data-description="This was the moment we officially decided to be together. I still remember how nervous I was holding your hand for the first time, the first time you rested your head on my shoulder, and that exact moment on the street when I finally asked you out."
+          data-images="assets/images/firstDate.webp">
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-icon">✦</span>
+              <span class="timeline-date">First Date</span>
             </div>
+            <h3>First Date as a Couple</h3>
+            <p>This was the moment we officially decided to be together. I still remember how nervous I was holding your
+              hand for the first time, the first time you rested your head on my shoulder, and that exact moment on the
+              street when I finally asked you out.</p>
+          </div>
+          <div class="timeline-media">
+            <img src="assets/images/firstDate.webp" alt="Memory from the first date as a couple" />
           </div>
         </article>
-      </section>
 
-      <section id="playlist" class="section reveal">
-        <div class="section-intro">
-          <p class="eyebrow">Playlist</p>
-          <h2>Soft music for the evening.</h2>
-        </div>
-        <div class="playlist-list">
-          <article class="playlist-card panel">
-            <div class="song-meta">
-              <strong>Moonlit Promise</strong>
-              <span>Soft piano • 3:22</span>
+        <article class="timeline-card panel timeline-right" tabindex="0" role="button"
+          aria-label="Open first anniversary memory" data-title="Our 1st Anniversary" data-date="2024"
+          data-description="Our very first anniversary! This was when I gave you flowers for the first time. Even though it was just a small gesture, you always appreciated whatever I gave you. This was the year I learned so much about what a real relationship means."
+          data-images="assets/images/anniversaryFirst.webp">
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-icon">✦</span>
+              <span class="timeline-date">2024</span>
             </div>
-            <button class="button secondary" type="button">Play</button>
-          </article>
-          <article class="playlist-card panel">
-            <div class="song-meta">
-              <strong>Rosewater</strong>
-              <span>Warm vocals • 4:08</span>
-            </div>
-            <button class="button secondary" type="button">Play</button>
-          </article>
-        </div>
-      </section>
+            <h3>Our 1st Anniversary</h3>
+            <p>Our very first anniversary! This was when I gave you flowers for the first time. Even though it was just
+              a small gesture, you always appreciated whatever I gave you. This was the year I learned so much about
+              what a real relationship means.</p>
+          </div>
+          <div class="timeline-media">
+            <img src="assets/images/anniversaryFirst.webp" alt="Memory from our anniversary" />
+          </div>
+        </article>
 
-      <section id="future" class="section reveal">
+        <article class="timeline-card panel timeline-left" tabindex="0" role="button"
+          aria-label="Open moments together memory" data-title="Our 2nd Year Together" data-date="2025"
+          data-description="Our second year together. It was a year where we were both super busy and fought quite a bit, but thank you for always being there for me and for always forgiving me no matter what mistakes I made."
+          data-images="assets/images/anniversarySecond.webp">
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-icon">✦</span>
+              <span class="timeline-date">2025</span>
+            </div>
+            <h3>Our 2nd Year Together</h3>
+            <p>Our second year together. It was a year where we were both super busy and fought quite a bit, but thank
+              you for always being there for me and for always forgiving me no matter what mistakes I made.</p>
+          </div>
+          <div class="timeline-media">
+            <img src="assets/images/anniversarySecond.webp" alt="Memory from moments together" />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- Section 6: Gallery -->
+    <section id="gallery" class="section reveal">
+      <div class="section-intro">
+        <p class="eyebrow">Gallery</p>
+        <h2>Moments Throughout 2026</h2>
+        <p>A collection of our favorite memories and moments captured throughout 2026.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card panel gallery-large" tabindex="0">
+          <img src="assets/images/galeryPhoto3.webp" alt="Gallery photo 1" />
+        </figure>
+        <figure class="gallery-card panel" tabindex="0">
+          <img src="assets/images/galeryPhoto2.webp" alt="Gallery photo 2" />
+        </figure>
+        <figure class="gallery-card panel" tabindex="0">
+          <img src="assets/images/galeryPhoto1.webp" alt="Gallery photo 3" />
+        </figure>
+        <figure class="gallery-card panel" tabindex="0">
+          <img src="assets/images/galeryPhoto4.webp" alt="Gallery photo 4" />
+        </figure>
+        <figure class="gallery-card panel" tabindex="0">
+          <img src="assets/images/galeryPhoto5.jpeg" alt="Gallery photo 5" />
+        </figure>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- Section 8: What I Love About You -->
+    <section id="love" class="section reveal">
+      <div class="section-intro">
+        <p class="eyebrow">What I love</p>
+        <h2>Little things that feel unforgettable.</h2>
+      </div>
+      <div class="love-grid">
+        <article class="love-card panel">
+          <h3>The way you listen.</h3>
+          <p>Every detail lands with warmth and true attention.</p>
+        </article>
+        <article class="love-card panel">
+          <h3>The way you accept me</h3>
+          <p>You always accept me just as I am, never ask for more, and always forgive me.</p>
+        </article>
+        <article class="love-card panel">
+          <h3>How we solve conflict</h3>
+          <p>Even though we fight often, we never go to sleep until every problem is resolved.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- Section 9: Future -->
+    <section id="future" class="section reveal">
+      <div class="section-intro">
+        <p class="eyebrow">Our future</p>
+        <h2>Milestones we can still feel ahead.</h2>
+        <p>A gentle promise for the chapters still to come.</p>
+      </div>
+      <div class="future-grid">
         <article class="future-card panel">
-          <p class="eyebrow">Future</p>
-          <h2>There is so much left to love.</h2>
-          <p>
-            Our story continues with quiet mornings, small celebrations, and the softness of being together.
-          </p>
+          <h3>More exercise</h3>
+          <p>We need to get more exercise and stay active together.</p>
         </article>
-      </section>
-
-      <section class="section reveal">
-        <article class="ending-card panel">
-          <p class="eyebrow">Ending</p>
-          <h2>Where every chapter feels closer than the last.</h2>
-          <a href="index.html" class="button primary">Return to the beginning</a>
+        <article class="future-card panel">
+          <h3>More small trips</h3>
+          <p>New places and the comfort of going anywhere together.</p>
         </article>
-      </section>
-    </main>
+        <article class="future-card panel">
+          <h3>More celebrations</h3>
+          <p>Soft evenings, candlelit tables, and thoughtful surprises.</p>
+        </article>
+        <article class="future-card panel">
+          <h3>Exploring nature together</h3>
+          <p>We need to explore more nature spots together—there's still so much out there for us to discover.</p>
+        </article>
+      </div>
+    </section>
 
-    <footer class="site-footer">
-      <p>Crafted for a quiet celebration of us.</p>
-    </footer>
+    <div class="section-divider" aria-hidden="true"><span></span></div>
 
-    <script src="assets/js/main.js"></script>
-  </body>
+    <!-- Section 10: Ending -->
+    <section id="ending" class="section reveal">
+      <article class="ending-card panel ending-full">
+        <p class="eyebrow">Closing</p>
+        <blockquote class="quote">"To the moon and back — always."</blockquote>
+        <h2>The next page feels like the best one yet.</h2>
+        <p>Thank you for being the reason this story exists.</p>
+        <p class="signature">— Always yours</p>
+
+        <!-- Back to Top button -->
+        <button id="scrollTopBtn" class="button secondary scroll-top-btn" type="button">
+          <i class="fa-solid fa-arrow-up"></i> Back to Top
+        </button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Crafted for a quiet celebration of us.</p>
+  </footer>
+
+  <!-- Lightbox Overlay & Modals -->
+  <div id="overlay" class="overlay hidden" aria-hidden="true"></div>
+
+  <div id="timelineModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Memory details">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-controls">
+      <button id="modalPrev" class="button secondary" type="button">Previous</button>
+      <button id="modalNext" class="button secondary" type="button">Next</button>
+    </div>
+  </div>
+
+
+
+  <script src="assets/js/main.js"></script>
+</body>
+
 </html>
